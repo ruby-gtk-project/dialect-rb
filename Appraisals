@@ -58,10 +58,12 @@ end
 
 appraise "head" do
   eval_gemfile "modular/x_std_libs.gemfile"
+  eval_gemfile "modular/rspec.gemfile"
 end
 
 appraise "current" do
   eval_gemfile "modular/x_std_libs.gemfile"
+  eval_gemfile "modular/rspec.gemfile"
 end
 
 appraise "dep-heads" do
@@ -70,6 +72,7 @@ end
 
 appraise "ruby-3-4" do
   eval_gemfile "modular/x_std_libs/r3/libs.gemfile"
+  eval_gemfile "modular/rspec_junit_formatter/r3/v0.8.gemfile"
 end
 
 appraise "audit" do
